@@ -1,3 +1,5 @@
+<p align="center"><img src="https://raw.githubusercontent.com/SmechMobile-Coalition/.github/main/profile/logo.png" alt="SmechMobile Coalition logo" height="240"></p>
+
 # SmechMobile Coalition
 
 A home for **AI-assisted mobile Linux ports**. AI help is welcome here, as long
