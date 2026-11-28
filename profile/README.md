@@ -3,9 +3,9 @@
 A home for **AI-assisted mobile Linux ports**. AI help is welcome here, as long
 as it is disclosed honestly and a human takes responsibility for the work.
 
-We are not an OS and not (today) a postmarketOS fork. We collect ports (device
-packages, kernels, patches) that are compatible with postmarketOS/Nura but that
-upstream may not take. We are **not affiliated** with postmarketOS or Nura.
+We are not an OS and not (today) a fork of any existing distro. We collect ports (device
+packages, kernels, patches) that are compatible with SmechMobile but that
+upstream may not take. We are **not affiliated** with postmarketOS, Nura, or any other project.
 
 ## Repositories
 
@@ -31,5 +31,5 @@ upstream may not take. We are **not affiliated** with postmarketOS or Nura.
 ## Where this could go
 
 Today this is a small collection point. With funding, members and enough people
-who want it, it could grow into a full-scale postmarketOS/Nura fork that
+who want it, it could grow into a standalone SmechMobile system that
 continues its own work. That is a possibility, not a promise or a timeline.
