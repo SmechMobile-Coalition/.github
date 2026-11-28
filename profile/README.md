@@ -1,0 +1,34 @@
+# SmechMobile Coalition
+
+A home for **AI-assisted mobile Linux ports**. AI help is welcome here, as long
+as it is disclosed honestly and a human takes responsibility for the work.
+
+We are not an OS and not (today) a postmarketOS fork. We collect ports (device
+packages, kernels, patches) that are compatible with postmarketOS/Nura but that
+upstream may not take. We are **not affiliated** with postmarketOS or Nura.
+
+## Repositories
+
+| Repository | What it is |
+|---|---|
+| [`org-policy`](https://github.com/SmechMobile-Coalition/org-policy) | The rules. Short and readable. |
+| [`smaports`](https://github.com/SmechMobile-Coalition/smaports) | Our own ports. This is where you submit yours. |
+| [`pmaports`](https://github.com/SmechMobile-Coalition/pmaports) | A copy of the upstream package tree with its original structure, minus the SM-T220 packages. |
+
+## Submit a port
+
+1. Read [`CONTRIBUTING.md`](https://github.com/SmechMobile-Coalition/smaports/blob/main/CONTRIBUTING.md).
+2. Open a pull request against the `submissions` branch of `smaports`.
+
+## The rules in short
+
+- Every commit is signed off (`git commit -s`).
+- AI help is disclosed per commit with an `Assisted-by:` line.
+- Upstream authors and licenses are always kept.
+- We send nothing AI-assisted to projects that don't accept it.
+
+## Where this could go
+
+Today this is a small collection point. With funding, members and enough people
+who want it, it could grow into a full-scale postmarketOS/Nura fork that
+continues its own work. That is a possibility, not a promise or a timeline.
