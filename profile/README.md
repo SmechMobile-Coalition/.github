@@ -26,6 +26,7 @@ upstream may not take. We are **not affiliated** with postmarketOS or Nura.
 - AI help is disclosed per commit with an `Assisted-by:` line.
 - Upstream authors and licenses are always kept.
 - We send nothing AI-assisted to projects that don't accept it.
+- New original port work is GPL-3.0-or-later; upstream code keeps its license.
 
 ## Where this could go
 
